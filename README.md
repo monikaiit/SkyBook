@@ -80,10 +80,4 @@ Server-Side Usage (PORT: 3000)
    node index.js       # Run Server 
 ```
 
-## Authors
-
-- [@Yash-Jain](https://github.com/yash-jainn)
-- [@Vishnu-Shakya](https://github.com/Vishnu-Shakya)
-- [@Surankan-De](https://github.com/surankan-de)
-
 
